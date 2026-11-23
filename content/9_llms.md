@@ -6,4 +6,5 @@ description = ""
 prettydate = "November 9"
 presenter = "<a href=\"https://www.cs.cornell.edu/home/kleinber/\">Jon Kleinberg</a>"
 open = true
+slides = "slides/jon-kleinberg.pdf"
 +++
