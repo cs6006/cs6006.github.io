@@ -5,4 +5,5 @@ description = ""
 [extra]
 prettydate = "September 28"
 presenter = "<a href=\"https://www.cs.cornell.edu/~bindel/\">David Bindel</a>"
+slides = "slides/bindel.pdf"
 +++
